@@ -9,3 +9,19 @@ var Obj = function(name) {
   this.name = name  
 }   
 var c = new Obj("hello");
+
+let car = Object.create(Object.prototype,
+  {
+    name:{
+      value: 'Fiesta',
+      configurable: true,
+      writable: true,
+      enumerable: false
+    },
+    maker:{
+      value: 'Ford',
+      configurable: true,
+      writable: true,
+      enumerable: true
+    }
+  });
